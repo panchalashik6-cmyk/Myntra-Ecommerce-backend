@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { FaSearch, FaUser, FaHeart, FaShoppingBag, FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
+import { FaSearch, FaUser, FaHeart, FaShoppingBag, FaBars, FaTimes,} from "react-icons/fa";
 import API from "../../services/api";
 
 function Navbar() {
