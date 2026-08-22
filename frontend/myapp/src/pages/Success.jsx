@@ -23,7 +23,6 @@ function Success() {
                 }}
             >
 
-                {/* SUCCESS ICON */}
 
                 <div
                     className="mx-auto mb-4 d-flex justify-content-center align-items-center"
@@ -41,8 +40,6 @@ function Success() {
                 </div>
 
 
-                {/* TITLE */}
-
                 <h1 className="fw-bold mb-3">
                     Order Placed Successfully!
                 </h1>
@@ -54,7 +51,7 @@ function Success() {
                 </p>
 
 
-                {/* ORDER ID */}
+        
 
                 {order && (
                     <div className="bg-light rounded p-3 mb-4">
@@ -71,7 +68,6 @@ function Success() {
                 )}
 
 
-                {/* PAYMENT */}
 
                 <div className="mb-4">
 
@@ -93,8 +89,6 @@ function Success() {
 
                 </div>
 
-
-                {/* BUTTONS */}
 
                 <div className="d-flex gap-3 justify-content-center">
 

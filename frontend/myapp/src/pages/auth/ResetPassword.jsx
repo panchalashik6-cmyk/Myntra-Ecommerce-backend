@@ -22,7 +22,6 @@ function ResetPassword() {
         setError("");
         setSuccess("");
 
-        // Check token
         if (!resetToken) {
             setError(
                 "Reset session expired. Please request a new OTP."
@@ -30,7 +29,6 @@ function ResetPassword() {
             return;
         }
 
-        // Check password
         if (!password) {
             setError("Please enter your new password");
             return;
@@ -43,7 +41,6 @@ function ResetPassword() {
             return;
         }
 
-        // Check confirm password
         if (!confirmPassword) {
             setError(
                 "Please confirm your password"
@@ -85,7 +82,8 @@ function ResetPassword() {
                 setPassword("");
                 setConfirmPassword("");
 
-                // Login page par bhejo
+
+
                 setTimeout(() => {
                     navigate("/login");
                 }, 1500);
@@ -166,8 +164,6 @@ function ResetPassword() {
                 </p>
 
 
-                {/* EMAIL */}
-
                 {email && (
                     <p
                         style={{
@@ -180,8 +176,6 @@ function ResetPassword() {
                     </p>
                 )}
 
-
-                {/* ERROR */}
 
                 {error && (
                     <div
@@ -199,8 +193,6 @@ function ResetPassword() {
                 )}
 
 
-                {/* SUCCESS */}
-
                 {success && (
                     <div
                         style={{
@@ -217,11 +209,7 @@ function ResetPassword() {
                 )}
 
 
-                {/* FORM */}
-
                 <form onSubmit={handleResetPassword}>
-
-                    {/* NEW PASSWORD */}
 
                     <div
                         style={{
@@ -303,9 +291,6 @@ function ResetPassword() {
                         />
 
                     </div>
-
-
-                    {/* RESET BUTTON */}
 
                     <button
                         type="submit"

@@ -40,19 +40,16 @@ function Login() {
 
       if (response.data.success) {
 
-        // JWT token save
         localStorage.setItem(
           "token",
           response.data.token
         );
 
-        // User data save
         localStorage.setItem(
           "user",
           JSON.stringify(response.data.user)
         );
 
-        // Login status
         localStorage.setItem(
           "isLogin",
           "true"
@@ -107,10 +104,7 @@ function Login() {
 
                 </div>
 
-
-                {/* ERROR */}
-
-                {error && (
+              {error && (
                   <div className="alert alert-danger">
                     {error}
                   </div>
@@ -138,9 +132,6 @@ function Login() {
                     />
 
                   </div>
-
-
-                  {/* Password */}
 
                   <div className="mb-3">
 
@@ -184,9 +175,6 @@ function Login() {
 
                   </div>
 
-
-                  {/* Forgot Password */}
-
                   <div className="text-end mb-3">
 
                     <Link
@@ -197,9 +185,6 @@ function Login() {
                     </Link>
 
                   </div>
-
-
-                  {/* Login */}
 
                   <button
                     type="submit"

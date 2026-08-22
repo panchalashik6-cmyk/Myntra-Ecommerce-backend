@@ -58,10 +58,7 @@ const VerifyForgotOTP = () => {
                     "OTP verified successfully!"
                 );
 
-                /*
-                 * Reset password page par email
-                 * aur resetToken bhej rahe hain.
-                 */
+
                 navigate("/reset-password", {
                     state: {
                         email: email.trim().toLowerCase(),
@@ -124,7 +121,6 @@ const VerifyForgotOTP = () => {
                 }}
             >
 
-                {/* HEADER */}
 
                 <h2
                     style={{
@@ -158,8 +154,6 @@ const VerifyForgotOTP = () => {
                 </p>
 
 
-                {/* EMAIL NOT FOUND */}
-
                 {!email && (
                     <p
                         style={{
@@ -171,8 +165,6 @@ const VerifyForgotOTP = () => {
                     </p>
                 )}
 
-
-                {/* FORM */}
 
                 <form onSubmit={handleVerifyOTP}>
 
@@ -246,8 +238,6 @@ const VerifyForgotOTP = () => {
                 </form>
 
 
-                {/* SUCCESS */}
-
                 {message && (
                     <p
                         style={{
@@ -261,8 +251,6 @@ const VerifyForgotOTP = () => {
                 )}
 
 
-                {/* ERROR */}
-
                 {error && (
                     <p
                         style={{
@@ -274,9 +262,6 @@ const VerifyForgotOTP = () => {
                         {error}
                     </p>
                 )}
-
-
-                {/* BACK */}
 
                 <button
                     type="button"

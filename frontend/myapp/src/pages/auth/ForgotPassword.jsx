@@ -16,16 +16,13 @@ function ForgotPassword() {
         setError("");
         setSuccess("");
 
-        // Clean email
         const cleanEmail = email.trim().toLowerCase();
 
-        // Empty email
         if (!cleanEmail) {
             setError("Please enter your email");
             return;
         }
 
-        // Basic email validation
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
         if (!emailRegex.test(cleanEmail)) {
@@ -54,9 +51,6 @@ function ForgotPassword() {
                     "OTP sent successfully to your email"
                 );
 
-                /*
-                 * OTP verification page par email bhej rahe hain.
-                 */
                 navigate("/verify-forgot-otp", {
                     state: {
                         email: cleanEmail
@@ -104,8 +98,6 @@ function ForgotPassword() {
                 }}
             >
 
-                {/* ================= HEADER ================= */}
-
                 <div className="text-center mb-4">
 
                     <h1
@@ -127,9 +119,6 @@ function ForgotPassword() {
 
                 </div>
 
-
-                {/* ================= ERROR ================= */}
-
                 {error && (
                     <div
                         className="alert alert-danger"
@@ -139,9 +128,6 @@ function ForgotPassword() {
                     </div>
                 )}
 
-
-                {/* ================= SUCCESS ================= */}
-
                 {success && (
                     <div
                         className="alert alert-success"
@@ -150,9 +136,6 @@ function ForgotPassword() {
                         {success}
                     </div>
                 )}
-
-
-                {/* ================= FORM ================= */}
 
                 <form onSubmit={handleForgotPassword}>
 
@@ -178,9 +161,6 @@ function ForgotPassword() {
 
                     </div>
 
-
-                    {/* SEND OTP BUTTON */}
-
                     <button
                         type="submit"
                         className="btn w-100 py-2"
@@ -202,9 +182,6 @@ function ForgotPassword() {
 
                 </form>
 
-
-                {/* ================= LOGIN ================= */}
-
                 <div className="text-center mt-4">
 
                     <span className="text-muted">
@@ -221,9 +198,6 @@ function ForgotPassword() {
                     </Link>
 
                 </div>
-
-
-                {/* ================= BACK BUTTON ================= */}
 
                 <div className="text-center mt-3">
 
